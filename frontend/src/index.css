@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply box-border;
+}
+
+body {
+  @apply bg-dark text-gray-300;
+}
+
+input, textarea, select {
+  @apply bg-gray-800 text-white border border-gray-700 rounded px-3 py-2;
+}
+
+input:focus, textarea:focus, select:focus {
+  @apply outline-none border-primary ring-2 ring-primary ring-opacity-50;
+}
+
+button {
+  @apply transition-all duration-200;
+}
+
+button:hover {
+  @apply opacity-90;
+}
